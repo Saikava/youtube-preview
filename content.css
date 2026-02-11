@@ -1,0 +1,70 @@
+/* YouTube Video Preview - Content Script Styles */
+
+/* Selection mode cursor */
+.yt-preview-selection-mode {
+    cursor: crosshair !important;
+}
+
+.yt-preview-selection-mode * {
+    cursor: crosshair !important;
+}
+
+/* Highlight effect on hover during selection */
+.yt-preview-highlight {
+    outline: 3px solid #ff0000 !important;
+    outline-offset: 2px;
+    border-radius: 12px;
+    position: relative;
+    z-index: 9999;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.3) !important;
+    transition: outline 0.15s ease, box-shadow 0.15s ease;
+}
+
+.yt-preview-highlight::before {
+    content: 'Click to select';
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ff0000;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    z-index: 10000;
+    pointer-events: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Preview badge */
+.yt-preview-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: linear-gradient(135deg, #ff0000, #cc0000);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    text-transform: uppercase;
+}
+
+/* Injected card subtle highlight */
+.yt-preview-injected {
+    position: relative;
+}
+
+.yt-preview-injected::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border: 2px solid rgba(255, 0, 0, 0.3);
+    border-radius: 14px;
+    pointer-events: none;
+}

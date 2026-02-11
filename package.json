@@ -1,0 +1,16 @@
+{
+    "name": "youtube-preview-extension",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Preview how your video will appear in YouTube's feed",
+    "license": "MIT",
+    "scripts": {
+        "test": "npx playwright test tests/auth-config.spec.js tests/edge-cases.spec.js tests/homepage.spec.js tests/injection-visibility.spec.js tests/revert-regression.spec.js tests/sidepanel-behavior.spec.js tests/sidepanel.spec.js tests/subscriptions-channel-info.spec.js",
+        "test:layout": "npx playwright test tests/layout-contract.spec.js --workers=1 --retries=0",
+        "test:headed": "npx playwright test --headed",
+        "test:debug": "npx playwright test --debug"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.40.0"
+    }
+}

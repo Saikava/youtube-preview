@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Preview</title>
+    <link rel="stylesheet" href="sidepanel.css">
+</head>
+
+<body>
+    <div class="popup-container">
+        <header class="popup-header">
+            <h1>YouTube Preview</h1>
+            <p class="subtitle">Preview your video in the feed</p>
+        </header>
+
+        <main class="popup-content">
+            <!-- Thumbnail Section -->
+            <section class="section">
+                <label class="section-label">Thumbnail</label>
+                <div class="thumbnail-upload" id="thumbnailDropZone">
+                    <input type="file" id="thumbnailInput" accept="image/*" hidden>
+                    <img id="thumbnailPreview" class="thumbnail-preview" alt="Thumbnail preview">
+                    <div class="upload-placeholder" id="thumbnailPlaceholder">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                            <circle cx="8.5" cy="8.5" r="1.5" />
+                            <polyline points="21,15 16,10 5,21" />
+                        </svg>
+                        <span>Click or drag image</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Title Section -->
+            <section class="section">
+                <label class="section-label" for="videoTitle">Title</label>
+                <input type="text" id="videoTitle" class="input-field" placeholder="Enter video title...">
+            </section>
+
+            <!-- Channel Section -->
+            <section class="section channel-section">
+                <label class="section-label">Channel</label>
+                <div class="channel-row">
+                    <div class="avatar-upload" id="avatarDropZone">
+                        <input type="file" id="avatarInput" accept="image/*" hidden>
+                        <img id="avatarPreview" class="avatar-preview" alt="Avatar preview">
+                        <div class="avatar-placeholder" id="avatarPlaceholder">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg>
+                        </div>
+                    </div>
+                    <input type="text" id="channelName" class="input-field channel-input" placeholder="Channel name...">
+                </div>
+            </section>
+
+            <!-- Metadata Section (read-only, extracted from replaced card) -->
+            <section class="section metadata-section">
+                <label class="section-label">Metadata (from replaced video)</label>
+                <input type="text" id="videoMetadata" class="input-field metadata-input" placeholder="Views • Time ago"
+                    readonly>
+            </section>
+
+            <!-- Action Buttons -->
+            <div class="actions">
+                <button id="selectFromPage" class="btn btn-secondary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="M21 21l-4.35-4.35" />
+                    </svg>
+                    Select from Page
+                </button>
+                <button id="injectPreview" class="btn btn-primary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="5,3 19,12 5,21" />
+                    </svg>
+                    Inject Preview
+                </button>
+            </div>
+        </main>
+
+        <footer class="popup-footer">
+            <button id="clearData" class="btn-text">Clear All Data</button>
+        </footer>
+    </div>
+
+    <script src="sidepanel.js"></script>
+</body>
+
+</html>

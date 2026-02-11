@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Test output
+test-results/
+playwright-report/
+test_output*.txt
+tests/auth.local.json
+tests/auth.json
+
+# OS files
+.DS_Store
+Thumbs.db
